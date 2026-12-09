@@ -11,7 +11,7 @@ def main(argv: list[str]) -> int:
         return 2
     rows = load(argv[1])
     customers = sorted({r["customer"] for r in rows})
-    print(summary(customers, rows))
+    print(summary(rows, customers))
     return 0
 
 

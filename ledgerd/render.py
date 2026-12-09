@@ -2,7 +2,7 @@
 from .aggregate import tier, totals
 
 
-def summary(customers: list[str], rows: list[dict]) -> str:
+def summary(rows: list[dict], customers: list[str]) -> str:
     by_name = totals(rows)
     out = ["customer,cents,tier"]
     for name in sorted(customers):
